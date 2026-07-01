@@ -1,0 +1,46 @@
+[
+  {
+    "id": "l-001",
+    "patientId": "p-001",
+    "test": "LDL Cholesterol",
+    "value": 142,
+    "unit": "mg/dL",
+    "referenceLow": 0,
+    "referenceHigh": 100,
+    "collectedAt": "2026-06-10T08:30:00Z",
+    "flagged": "high"
+  },
+  {
+    "id": "l-002",
+    "patientId": "p-001",
+    "test": "HDL Cholesterol",
+    "value": 38,
+    "unit": "mg/dL",
+    "referenceLow": 40,
+    "referenceHigh": 60,
+    "collectedAt": "2026-06-10T08:30:00Z",
+    "flagged": "low"
+  },
+  {
+    "id": "l-003",
+    "patientId": "p-002",
+    "test": "HbA1c",
+    "value": 8.1,
+    "unit": "%",
+    "referenceLow": 0,
+    "referenceHigh": 5.7,
+    "collectedAt": "2026-06-18T09:00:00Z",
+    "flagged": "high"
+  },
+  {
+    "id": "l-004",
+    "patientId": "p-003",
+    "test": "INR",
+    "value": 3.4,
+    "unit": "",
+    "referenceLow": 2.0,
+    "referenceHigh": 3.0,
+    "collectedAt": "2026-06-22T07:45:00Z",
+    "flagged": "high"
+  }
+]

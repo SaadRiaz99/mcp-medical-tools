@@ -1,0 +1,8 @@
+[
+  { "id": "u-clin-1", "name": "Dr. Aisha Khan", "role": "clinician" },
+  { "id": "u-clin-2", "name": "Dr. Marcus Lee", "role": "clinician" },
+  { "id": "u-nurse-1", "name": "Nurse Priya Shah", "role": "nurse" },
+  { "id": "u-recep-1", "name": "Jordan Park", "role": "receptionist" },
+  { "id": "u-pharm-1", "name": "Rita Chen, PharmD", "role": "pharmacist" },
+  { "id": "u-admin-1", "name": "Sam Whittaker", "role": "admin" }
+]

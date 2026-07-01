@@ -1,0 +1,7 @@
+[
+  { "payer": "Aetna", "procedure": "CPT-99213", "covered": true, "copayUsd": 25, "requiresPriorAuth": false },
+  { "payer": "Aetna", "procedure": "CPT-73721", "covered": true, "copayUsd": 50, "requiresPriorAuth": true },
+  { "payer": "United Healthcare", "procedure": "CPT-99213", "covered": true, "copayUsd": 30, "requiresPriorAuth": false },
+  { "payer": "United Healthcare", "procedure": "CPT-73721", "covered": false, "copayUsd": 0, "requiresPriorAuth": true },
+  { "payer": "Cigna", "procedure": "CPT-99213", "covered": true, "copayUsd": 20, "requiresPriorAuth": false }
+]

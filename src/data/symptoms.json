@@ -1,0 +1,38 @@
+[
+  {
+    "keywords": ["chest pain", "shortness of breath", "pressure in chest"],
+    "urgency": "emergency",
+    "specialty": "cardiology",
+    "guidance": "Possible acute coronary syndrome. Activate EMS / send to ER immediately."
+  },
+  {
+    "keywords": ["severe headache", "sudden weakness", "slurred speech", "facial droop"],
+    "urgency": "emergency",
+    "specialty": "neurology",
+    "guidance": "Possible stroke. Activate stroke protocol; do not delay transport."
+  },
+  {
+    "keywords": ["fever", "cough", "sore throat"],
+    "urgency": "low",
+    "specialty": "primary care",
+    "guidance": "Likely viral URI. Symptomatic care; telehealth follow-up if not improving in 3-5 days."
+  },
+  {
+    "keywords": ["abdominal pain", "nausea", "vomiting"],
+    "urgency": "moderate",
+    "specialty": "gastroenterology",
+    "guidance": "Schedule same-day evaluation; consider imaging and labs."
+  },
+  {
+    "keywords": ["anxiety", "panic", "can't sleep", "insomnia"],
+    "urgency": "low",
+    "specialty": "psychiatry",
+    "guidance": "Behavioral health follow-up; consider screening for mood disorders."
+  },
+  {
+    "keywords": ["rash", "itching", "hives"],
+    "urgency": "low",
+    "specialty": "dermatology",
+    "guidance": "Outpatient dermatology referral. Flag any airway involvement as emergency."
+  }
+]

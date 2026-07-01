@@ -1,0 +1,39 @@
+{
+  "catalog": [
+    { "name": "Lisinopril", "class": "ACE inhibitor", "commonDosages": ["5mg", "10mg", "20mg"] },
+    { "name": "Atorvastatin", "class": "statin", "commonDosages": ["10mg", "20mg", "40mg"] },
+    { "name": "Warfarin", "class": "anticoagulant", "commonDosages": ["2mg", "5mg"] },
+    { "name": "Aspirin", "class": "antiplatelet", "commonDosages": ["81mg", "325mg"] },
+    { "name": "Metformin", "class": "biguanide", "commonDosages": ["500mg", "1000mg"] },
+    { "name": "Sertraline", "class": "SSRI", "commonDosages": ["25mg", "50mg", "100mg"] },
+    { "name": "Amoxicillin", "class": "penicillin antibiotic", "commonDosages": ["250mg", "500mg"] },
+    { "name": "Ibuprofen", "class": "NSAID", "commonDosages": ["200mg", "400mg", "600mg"] }
+  ],
+  "interactions": [
+    {
+      "pair": ["warfarin", "aspirin"],
+      "severity": "high",
+      "description": "Concomitant use greatly increases bleeding risk."
+    },
+    {
+      "pair": ["warfarin", "ibuprofen"],
+      "severity": "high",
+      "description": "NSAIDs increase bleeding risk with anticoagulants."
+    },
+    {
+      "pair": ["lisinopril", "ibuprofen"],
+      "severity": "moderate",
+      "description": "NSAIDs may reduce antihypertensive effect and increase renal risk."
+    },
+    {
+      "pair": ["atorvastatin", "amoxicillin"],
+      "severity": "low",
+      "description": "No clinically significant interaction; informational only."
+    },
+    {
+      "pair": ["metformin", "ibuprofen"],
+      "severity": "low",
+      "description": "Generally safe; monitor renal function in chronic use."
+    }
+  ]
+}

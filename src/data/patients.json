@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p-001",
+    "mrn": "MRN-100001",
+    "firstName": "John",
+    "lastName": "Doe",
+    "dob": "1975-04-12",
+    "gender": "male",
+    "allergies": ["penicillin"],
+    "activeMedications": ["lisinopril", "atorvastatin"],
+    "conditions": ["hypertension", "hyperlipidemia"],
+    "insurance": { "payer": "Aetna", "memberId": "AET-883201" }
+  },
+  {
+    "id": "p-002",
+    "mrn": "MRN-100002",
+    "firstName": "Mary",
+    "lastName": "Johnson",
+    "dob": "1982-09-23",
+    "gender": "female",
+    "allergies": ["sulfa"],
+    "activeMedications": [],
+    "conditions": ["type 2 diabetes"],
+    "insurance": { "payer": "United Healthcare", "memberId": "UHC-551020" }
+  },
+  {
+    "id": "p-003",
+    "mrn": "MRN-100003",
+    "firstName": "Robert",
+    "lastName": "Garcia",
+    "dob": "1965-01-30",
+    "gender": "male",
+    "allergies": ["aspirin"],
+    "activeMedications": ["warfarin", "metformin"],
+    "conditions": ["atrial fibrillation", "type 2 diabetes"],
+    "insurance": { "payer": "Cigna", "memberId": "CIG-220911" }
+  },
+  {
+    "id": "p-004",
+    "mrn": "MRN-100004",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "dob": "1990-07-15",
+    "gender": "female",
+    "allergies": [],
+    "activeMedications": ["sertraline"],
+    "conditions": ["depression"],
+    "insurance": { "payer": "Aetna", "memberId": "AET-912034" }
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pr-001",
+    "name": "Dr. Aisha Khan",
+    "specialty": "cardiology",
+    "availableSlots": [
+      "2026-07-07T09:00:00Z",
+      "2026-07-07T10:30:00Z",
+      "2026-07-08T14:00:00Z"
+    ]
+  },
+  {
+    "id": "pr-002",
+    "name": "Dr. Marcus Lee",
+    "specialty": "endocrinology",
+    "availableSlots": ["2026-07-07T11:00:00Z", "2026-07-09T09:30:00Z"]
+  },
+  {
+    "id": "pr-003",
+    "name": "Dr. Lena Park",
+    "specialty": "psychiatry",
+    "availableSlots": ["2026-07-07T15:00:00Z", "2026-07-08T16:30:00Z"]
+  }
+]

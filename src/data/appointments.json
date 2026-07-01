@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a-001",
+    "patientId": "p-001",
+    "providerId": "pr-001",
+    "datetime": "2026-06-15T09:00:00Z",
+    "reason": "Annual cardiology follow-up",
+    "status": "completed"
+  },
+  {
+    "id": "a-002",
+    "patientId": "p-002",
+    "providerId": "pr-002",
+    "datetime": "2026-06-20T11:00:00Z",
+    "reason": "Diabetes management",
+    "status": "completed"
+  }
+]
